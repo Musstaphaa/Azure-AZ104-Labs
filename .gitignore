@@ -1,0 +1,4 @@
+﻿*.json.bak
+exported.json
+*.parameters.local.json
+.azure/
